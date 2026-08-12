@@ -1,0 +1,107 @@
+.applications__item {
+  display: grid;
+  align-items: center;
+  border-bottom: 1px solid #e2e4e1;
+  position: relative;
+
+  .applications__place {
+    display: flex;
+    flex-direction: column;
+
+    .applications__company{
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .applications__position {
+      font-size: 13px;
+      color: #5b6168;
+    }
+  }
+
+  .applications__date {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    font-weight: 400;
+    color: #5b6168;
+  }
+
+  .applications__status {
+    display: inline-flex;
+    align-items: center;
+    
+    .status-pill {
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 600;
+      width: fit-content;
+
+      &.status-pill_applied {
+        background: #f0f1f2;
+        color: #4b5058;
+      }
+
+      &.status-pill_interview {
+        background: #fbf0df;
+        color: #8a570f;
+      }
+
+      &.status-pill_offer {
+        background: #e1f2ea;
+        color: #1f7a5c;
+      }
+
+      &.status-pill_rejected {
+        background: #faeaea;
+        color: #b5484d;
+      }
+
+      &::before {
+        display: inline-block;
+        content: "";
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: currentColor;
+        margin-right: 6px;
+        vertical-align: middle;
+      }
+    }
+  }
+
+  .applications__notes {
+    font-size: 13px;
+    color: #5b6168;
+    font-weight: 400;
+  }
+
+  .application__edit {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    color: #5b6168;
+    cursor: pointer;
+    padding: 2px;
+    border-radius: 6px;
+
+    &:hover {
+      background: #f0f1f2;
+      color: #1b1f23;
+    }
+  }
+
+  & > *:not(.application__edit) {
+    padding: 14px 16px;
+  }
+
+  &:last-child {
+    border-bottom: none;
+  }
+}

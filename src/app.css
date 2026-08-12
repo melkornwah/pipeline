@@ -1,0 +1,9 @@
+.app {
+  max-width: 960px;
+  width: 100vw;
+  padding: 0;
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}

@@ -1,0 +1,31 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+
+  @media (min-width: 850px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .stats__item {
+    display: flex;
+    flex-direction: column;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #e2e4e1;
+
+    .stats__value {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    .stats__label {
+      font-weight: 400;
+      font-size: 12px;
+      color: #5b6168;
+      text-transform: uppercase;
+    }
+  }
+}
